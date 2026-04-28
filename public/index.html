@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Helper</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-content">
+        <h1>Claude Helper</h1>
+        <p class="subtitle">Dashboard for Claude Code</p>
+      </div>
+      <div class="header-actions">
+        <button id="refresh-btn" class="btn btn-secondary">Refresh</button>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="skills">Skills</button>
+      <button class="tab" data-tab="sessions">Sessions</button>
+      <button class="tab" data-tab="models">Models</button>
+      <button class="tab" data-tab="commands">Commands</button>
+      <button class="tab" data-tab="info">System Info</button>
+    </nav>
+
+    <main class="content">
+      <!-- Skills Tab -->
+      <section id="skills" class="tab-content active">
+        <div class="section-header">
+          <h2>Skills</h2>
+          <span id="skills-count" class="badge">0</span>
+        </div>
+        <div id="skills-list" class="card-grid">
+          <div class="loading">Loading skills...</div>
+        </div>
+      </section>
+
+      <!-- Sessions Tab -->
+      <section id="sessions" class="tab-content">
+        <div class="section-header">
+          <h2>Sessions</h2>
+          <span id="sessions-count" class="badge">0</span>
+        </div>
+        <div id="sessions-list" class="list">
+          <div class="loading">Loading sessions...</div>
+        </div>
+      </section>
+
+      <!-- Models Tab -->
+      <section id="models" class="tab-content">
+        <div class="section-header">
+          <h2>Available Models</h2>
+        </div>
+        <div id="models-list" class="card-grid">
+          <div class="loading">Loading models...</div>
+        </div>
+      </section>
+
+      <!-- Commands Tab -->
+      <section id="commands" class="tab-content">
+        <div class="section-header">
+          <h2>Helpful Commands</h2>
+        </div>
+        <div id="commands-list">
+          <div class="loading">Loading commands...</div>
+        </div>
+      </section>
+
+      <!-- System Info Tab -->
+      <section id="info" class="tab-content">
+        <div class="section-header">
+          <h2>System Information</h2>
+        </div>
+        <div id="info-content">
+          <div class="loading">Loading system info...</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Claude Helper &copy; 2026</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
